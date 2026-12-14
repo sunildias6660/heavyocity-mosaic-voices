@@ -69,3 +69,4 @@ Yes. Open two instances and blend them, or use the built-in dual-layer slot to s
 Heavyocity and Mosaic Voices are trademarks of Heavyocity Media. Windows is a trademark of Microsoft Corporation. All other product names belong to their respective owners.
 
 <!-- m:300fb347b0 -->
+
